@@ -1,10 +1,18 @@
-# CTPETEAMS
+# ctpeteams.github.io
+CTPETEAMS site
+
+The public website of CTPETEAMS, CTP's team and project management application, Higher Team Management via C-domain.
+
+Live site: https://ctpeteams.github.io/
+
+CTPETEAMS is part of the CTPVerse, a network of sites built around Conscious Translational Physics (CTP). The site presents the operating layer for the CTPVerse, the dashboard where CTP gets built, by the people building it, together.
+
+Part of the CTPVerse: https://ctpverse.github.io/
 
 CTP's team and project management application — Higher Team Management via C-domain.
 
 Our version of project management software. Not another Asana, not another Trello. A dashboard built the CTP way, for how CTP work actually happens: teams, tasks, and the energy moving through a project. The operating layer for the CTPVerse — the dashboard where CTP gets built, by the people building it, together.
 
-- Live site: https://ctpeteams.github.io/ (not yet deployed — repo pending)
 - Org: https://github.com/CTPETEAMS
 - LinkedIn: https://linkedin.com/showcase/ctpeteams
 - Spec: `~/workspace/goals/ctpeteams-project-management-app/files/CTPETEAMS-spec.md`
