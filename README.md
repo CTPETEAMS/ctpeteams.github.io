@@ -13,7 +13,7 @@ CTP's team and project management application — Higher Team Management via C-d
 
 Our version of project management software. Not another Asana, not another Trello. A dashboard built the CTP way, for how CTP work actually happens: teams, tasks, and the energy moving through a project. The operating layer for the CTPVerse — the dashboard where CTP gets built, by the people building it, together.
 
-- Org: https://github.com/CTPETEAMS
+- Org: https://github.com/ctpteams
 - LinkedIn: https://linkedin.com/showcase/ctpeteams
 - Spec: `~/workspace/goals/ctpeteams-project-management-app/files/CTPETEAMS-spec.md`
 - Built with [Hugo](https://gohugo.io/) (extended 0.152.2), deployed via
