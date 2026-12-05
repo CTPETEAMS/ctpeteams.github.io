@@ -117,7 +117,15 @@ The project is **parked** — set aside to return to later, by decision. The alp
 - The alpha's sample data is not real data. Nothing in the alpha is a member's real project.
 - AI agents and scheduled social posting are extensions for later phases, not part of the first builds.
 
-## 7. Open questions — decisions needed
+## 7. Branding
+
+The corporate mark is the circular CTP Energy logo — the LENS logo: a black disc/lens with C at top, T bottom left, P bottom right, ENERGY across the middle, in an alien-encounters-style font. It conveys the entire science — the C, T and P and the physical energy; the disc below is the atom in the outer electron shell, and also the craft in the field that emanates from the craft itself. The logo is both the craft and CTP Energy itself.
+
+It is the CTP Energy logo, NOT the CTP-EOS logo — CTP-EOS is the triangular logo with the letters. Never present the lens logo as the CTP-EOS logo. CTPETEAMS carries the CTP wordmark in Orbitron for its title; the lens logo is the corporate mark above it, not the CTPETEAMS logo.
+
+File: `~/workspace/ctpverse-dashboard/artwork/ctp-energy-logo.jpg` (640×640).
+
+## 8. Open questions — decisions needed
 
 1. **When does CTPETEAMS unpark** — what comes first when work resumes, and what is the trigger?
 2. **The 38 verticals** — is the list final, and which verticals come first in Phase 3?
