@@ -95,12 +95,29 @@
      the same kind in a row. On every page load a random slide is shown
      first, then every 5s a random slide of the opposite kind crossfades in. */
   var heroImgs = document.querySelectorAll('.xfade-stage img');
+  /* Mobile delivery: hero slides carry data-src/data-srcset (and the
+     <picture> <source> carries data-srcset) and fetch nothing until they
+     are shown. Load a slide's real sources just before it is displayed,
+     so the phone downloads only the visible slide on load — and the
+     <picture> media query serves it the -800 file regardless of DPR. */
+  function loadHeroImg(img){
+    if(!img || !img.hasAttribute('data-src')) return;
+    var pic = img.parentNode;
+    var source = pic ? pic.querySelector('source') : null;
+    if(source && source.hasAttribute('data-srcset')) source.setAttribute('srcset', source.getAttribute('data-srcset'));
+    img.setAttribute('srcset', img.getAttribute('data-srcset'));
+    img.setAttribute('src', img.getAttribute('data-src'));
+    img.removeAttribute('data-src');
+    img.removeAttribute('data-srcset');
+    if(source) source.removeAttribute('data-srcset');
+  }
   if(heroImgs.length > 1){
     var naturals = [], abstracts = [];
     heroImgs.forEach(function(img){
       (img.getAttribute('data-kind') === 'natural' ? naturals : abstracts).push(img);
     });
     var current = heroImgs[Math.floor(Math.random() * heroImgs.length)];
+    loadHeroImg(current);
     current.classList.add('is-active');
     var nextKind = current.getAttribute('data-kind') === 'natural' ? 'abstract' : 'natural';
     setInterval(function(){
@@ -111,6 +128,7 @@
         next = pool[Math.floor(Math.random() * pool.length)];
       }
       current.classList.remove('is-active');
+      loadHeroImg(next);
       next.classList.add('is-active');
       current = next;
       nextKind = nextKind === 'natural' ? 'abstract' : 'natural';

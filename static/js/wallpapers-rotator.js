@@ -15,9 +15,24 @@
     var img = slide.querySelector('img');
     return img ? img.alt : '';
   }
+  function loadWpImg(slide){
+    /* Mobile delivery: non-active wallpaper slides carry data-src/data-srcset
+       (+ <source data-srcset>) and fetch nothing until shown. */
+    var img = slide.querySelector('img');
+    if(!img || !img.hasAttribute('data-src')) return;
+    var pic = img.parentNode;
+    var source = pic ? pic.querySelector('source') : null;
+    if(source && source.hasAttribute('data-srcset')) source.setAttribute('srcset', source.getAttribute('data-srcset'));
+    img.setAttribute('srcset', img.getAttribute('data-srcset'));
+    img.setAttribute('src', img.getAttribute('data-src'));
+    img.removeAttribute('data-src');
+    img.removeAttribute('data-srcset');
+    if(source) source.removeAttribute('data-srcset');
+  }
   function show(i){
     slides[idx].classList.remove('is-active');
     idx = i;
+    loadWpImg(slides[idx]);
     slides[idx].classList.add('is-active');
     if(label){ label.textContent = nameOf(slides[idx]); }
   }
